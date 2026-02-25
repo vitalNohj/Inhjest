@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite DB (local/dev)
+*.db
+*.db-journal
+
+# Logs
+*.log
+npm-debug.log*

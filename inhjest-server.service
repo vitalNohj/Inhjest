@@ -1,0 +1,19 @@
+[Unit]
+Description=Injest Server
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/opt/inhjest/.env
+WorkingDirectory=/opt/inhjest
+ExecStart=/usr/bin/env node inhjest-server.js
+Restart=always
+RestartSec=5
+User=root
+Group=root
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+

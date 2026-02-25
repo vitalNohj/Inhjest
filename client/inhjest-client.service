@@ -1,0 +1,19 @@
+[Unit]
+Description=Injest Client
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/opt/inhjest-client/.env
+WorkingDirectory=/opt/inhjest-client
+ExecStart=/usr/bin/env node client/inhjest-client.js
+Restart=always
+RestartSec=10
+User=root
+Group=root
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+
